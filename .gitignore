@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 模型文件（太大，不提交）
+*.pth
+*.pt
+*.h5
+*.onnx
+
+# 数据文件（太大，不提交）
+data/
+*.zip
+*.tar.gz
+
+# 训练输出
+runs/
+logs/
+
+# IDE
+.vscode/
+.idea/
+
+# 环境变量
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db
